@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StockMind AI Application</title>
+    <link rel="stylesheet" href="styles.css">  <!-- Include any necessary CSS files -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Setup Screen -->
+    <div id="setup-screen">
+        <h1>Welcome to StockMind AI</h1>
+        <p>Please complete the setup to get started.</p>
+        <!-- Setup inputs go here -->
+    </div>
+    
+    <!-- Dashboard -->
+    <div id="dashboard">
+        <input type="text" id="search-bar" placeholder="Search...">
+        <div id="scorecards">
+            <div class="scorecard">Score Card 1</div>
+            <div class="scorecard">Score Card 2</div>
+            <div class="scorecard">Score Card 3</div>
+            <div class="scorecard">Score Card 4</div>
+            <div class="scorecard">Score Card 5</div>
+        </div>
+        <div id="price-chart-container">
+            <canvas id="price-chart"></canvas>
+        </div>
+        <div id="news-panel">
+            <h2>Latest News</h2>
+            <!-- News items will be populated here -->
+        </div>
+        <div id="sentiment-panel">
+            <h2>Market Sentiment</h2>
+            <!-- Sentiment data will be displayed here -->
+        </div>
+        <div id="lists">
+            <h2>Bull/Bear/Risk Lists</h2>
+            <!-- Lists will be populated here -->
+        </div>
+        <div id="outlook-section">
+            <h2>Market Outlook</h2>
+            <!-- Outlook data will be displayed here -->
+        </div>
+        <div id="ai-analysis">
+            <h2>AI Analysis</h2>
+            <button onclick="toggleAnalysisTabs()">Toggle Analysis</button>
+            <div class="ai-tab" id="ai-tab-1">Analysis Tab 1</div>
+            <div class="ai-tab" id="ai-tab-2">Analysis Tab 2</div>
+            <!-- Additional analysis tabs as needed -->
+        </div>
+    </div>
+    
+    <script src="main.js"></script>
+    <script src="dashboard.js"></script>
+    <script src="chart-setup.js"></script>
+</body>
+</html>
